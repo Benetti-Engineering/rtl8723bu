@@ -4850,7 +4850,7 @@ static s32 cfg80211_rtw_remain_on_channel(struct wiphy *wiphy,
 	}
 #endif
 
-	rtw_cfg80211_ready_on_channel(padapter, cookie, channel, channel_type, duration, GFP_KERNEL);
+	rtw_cfg80211_ready_on_channel(padapter, ro_cookie, channel, channel_type, duration, GFP_KERNEL);
 
 exit:
 	if (err) {
